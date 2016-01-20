@@ -117,6 +117,7 @@ WTF下载：http://115.159.67.204/Tutorial/Download/wtf-1.0.rar
 
 // 注意：Command接口的实现类一定要定义在名称形式如“com.*.wechat.mvc.commands”的包中，因为在applicationContext-servlet.xml配置文件中已经指明了要对这种形式的包进行扫描以发现可以自动装配的Bean
 
+
 package com.user.wechat.mvc.commands;
 
  
